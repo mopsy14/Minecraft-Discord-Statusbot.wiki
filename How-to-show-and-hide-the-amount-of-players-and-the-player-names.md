@@ -1,5 +1,6 @@
 Go to the config.yml file, and open it.
 If it isn't in your config file yet, paste this 2 lines in the file:
+
 showamountofplayers: true
 showplayernames: true
 
