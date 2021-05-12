@@ -1,0 +1,1 @@
+First follow [this](https://github.com/mopsy14/Spigot-Statusbot/wiki/How-to-connect-to-a-discord-bot) wiki page.
