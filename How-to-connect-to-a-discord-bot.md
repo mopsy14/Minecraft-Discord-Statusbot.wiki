@@ -11,11 +11,11 @@ You can do the next step on two ways:
    Go to your server console, and use type: reload
 2.
    Go to the console of your server.
-   Use the command /settoken, to insert your discord bot token.
+   Use the command /statusbot settoken, to insert your discord bot token.
    For example:
-   settoken IIIFJijajwdjHGUHNJhfejhnjJIHfnl.fjwiaGJIJJIfjw.JIFJOIWJIJOFA
-   Now there will be some messages in the console, and then you are done (The token will be saved in the config.yml file, so when you enter a token, it  
-   will be saved)
+   statusbot settoken IIIFJijajwdjHGUHNJhfejhnjJIHfnl.fjwiaGJIJJIfjw.JIFJOIWJIJOFA
+   Now there will be some messages in the console, and then you are done (The token will be saved in the config.yml file, so when you enter a 
+   token, it will be saved)
 
 If everything goes alright, your Discord bot will now come online, and when you shutdown your server it will go offline.
 If you have any questions, ask them.
