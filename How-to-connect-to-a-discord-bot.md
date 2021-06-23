@@ -1,5 +1,5 @@
 First you need to create a discord bot, you can do that using this link: https://discord.com/developers/applications.
-Now download the latest release of this project, and paste the .jar file in the /plugins folder of your Minecraft server.
+Now download the latest Spigot release of this project, and paste the .jar file in the /plugins folder of your Minecraft server.
 Start the server.
 There will be two messages in the console, one will tell you that you have to insert a token in the config file, and the other will tell you to reload the server after that.
 You can do the next step on two ways:
