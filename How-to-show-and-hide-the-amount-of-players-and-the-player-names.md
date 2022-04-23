@@ -1,3 +1,5 @@
+**Note that this isn't supported for the Fabric releases yet**!
+
 Go to the config.yml file, and open it.
 
 showamountofplayers means the Discord bot will show the amount of players in the server if the value is 'true', so if you change 'true' to 'false' it will not show the amount of players in the server.
