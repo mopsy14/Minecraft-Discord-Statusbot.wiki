@@ -7,6 +7,6 @@ showplayernames means the Discord bot will show the usernames of every player th
 
 Save and exit the file, and reload the plugin (if you are using a BungeeCord release, restart the server), and the changes will be applied.
 
-Or use the commands:
+Or use the commands (Spigot only):
 * Statusbot setshowamountofplayers [true/false]
 * Statusbot setshowplayernames [true/false]
