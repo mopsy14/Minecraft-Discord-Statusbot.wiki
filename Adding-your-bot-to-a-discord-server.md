@@ -1,0 +1,11 @@
+To add your discord bot to a discord server is quite simple.
+1. Go to [https://discord.com/developers/applications](https://discord.com/developers/applications).
+2. Login to a discord account that contains the bot.
+3. Click the application that has the bot you want to add to the server.
+4. Search for the the _APPLICATION ID_.
+5. If you don't have permission to manage the server you want to add the bot to, logout and login with an account that does. 
+6. Replace **_applicationid_** by the application id you just found, and open this URL in your browser: discord.com/api/oauth2/authorize?client_id=**_applicationid_**&permissions=0&scope=bot
+7. You will now get a screen in which you can select the server you want to add the bot to.
+8. Click authorize.
+
+Now you should see the discord bot in the server you added it to.
