@@ -10,29 +10,29 @@ You can do the next step on two ways:
 
 1.
  
-   Open the /plugins folder, there will be a folder with the name of the plugin, open it.
+      Open the /plugins folder, there will be a folder with the name of the plugin, open it.
 
-   There is one file in it, called config.yml, open this file with notepad.
+      There is one file in it, called config.yml, open this file with notepad.
 
-   Enter the token of your Discord bot between the '', for example BotToken: 'IIIFJijajwdjHGUHNJhfejhnjJIHfnl.fjwiaGJIJJIfjw.JIFJOIWJIJOFA'
+      Enter the token of your Discord bot between the '', for example BotToken: 'IIIFJijajwdjHGUHNJhfejhnjJIHfnl.fjwiaGJIJJIfjw.JIFJOIWJIJOFA'
 
-   Save and exit the file.
+      Save and exit the file.
 
-   Go to your server console, and type: reload
+      Go to your server console, and type: reload
 
 2.
 
-   Go to the console of your server.
+      Go to the console of your server.
 
-   Use the command /statusbot settoken, to insert your discord bot token.
+      Use the command /statusbot settoken, to insert your discord bot token.
 
-   For example:
+      For example:
 
-   statusbot settoken IIIFJijajwdjHGUHNJhfejhnjJIHfnl.fjwiaGJIJJIfjw.JIFJOIWJIJOFA
+      statusbot settoken IIIFJijajwdjHGUHNJhfejhnjJIHfnl.fjwiaGJIJJIfjw.JIFJOIWJIJOFA
 
-   Now there will be some messages in the console, and then you are done (The token will be saved in the config.yml file, so when you enter a      
+      Now there will be some messages in the console, and then you are done (The token will be saved in the config.yml file, so when you enter a      
 
-   token, it will be saved)
+      token, it will be saved)
 
 If everything goes alright, your Discord bot will now come online, and when you shutdown your server it will go offline.
 
