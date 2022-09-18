@@ -1,1 +1,1 @@
-Welcome to the Spigot-Statusbot wiki!
+Go here: [link](https://github.com/mopsy14/Spigot-Statusbot/wiki/Getting-started)
