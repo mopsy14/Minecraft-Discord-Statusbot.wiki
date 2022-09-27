@@ -1,3 +1,5 @@
+First create a discord bot. [This](https://github.com/mopsy14/Spigot-Statusbot/wiki/Creating-a-discord-bot) is a guide that tells you how.
+
 If you use a Spigot release, first follow [this](https://github.com/mopsy14/Spigot-Statusbot/wiki/How-to-connect-to-a-discord-bot-(Spigot)) wiki page.
 
 If you use a BungeeCord release, first follow [this](https://github.com/mopsy14/Spigot-Statusbot/wiki/How-to-configure-the-plugin-(BungeeCord)) wiki page.
