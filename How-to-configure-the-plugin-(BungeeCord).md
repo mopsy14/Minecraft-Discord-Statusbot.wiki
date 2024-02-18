@@ -1,4 +1,4 @@
-## THIS PAGE IS OUTDATED AND WILL BE UPDATED ASAP
+### THIS PAGE IS OUTDATED AND WILL BE UPDATED ASAP
 
 First you need to create a discord bot, you can do that using this link: https://discord.com/developers/applications.
 Now download the latest bungeecord release of this project, and paste the .jar file in the /plugins folder of your Minecraft server.
