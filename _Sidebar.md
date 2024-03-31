@@ -1,9 +1,6 @@
 # Statusbot Wiki
 
 ### [[Getting started]] 
-
- <hr style="height:100px"> 
-
 ### [[Creating a discord bot]]
 ### [[Adding your bot to a discord server]]
 ### [[Installing the plugin]]
