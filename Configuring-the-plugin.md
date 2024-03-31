@@ -5,6 +5,6 @@ To use the plugin you need to link your bot to the plugin.
    For Spigot, Bungeecord and Velocity the path is _<Your_MC_Server>\plugins\Statusbot\statusbot_config.yml_.  
 For Fabric and Forge the path is _<Your_MC_Server>\config\statusbot_config.yml_.  
 
-2. In that file you will find a field called _'bot_token'_ there you need to enter the token of your discord bot.  
+2. In that file you will find a field called _'bot_token'_ there you need to enter the token of your discord bot you saved earlier.  
 
 The other settings are meant for translations and disabling/enabling of certain features, from version 17.0 the config will also have comments explaining each setting.
