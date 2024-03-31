@@ -1,4 +1,8 @@
 # Statusbot Wiki
 
 [[Getting started]]
-[Getting started](https://github.com/mopsy14/Minecraft-Discord-Statusbot/wiki/Getting-started)
+[[Creating a discord bot]]
+[[Adding your bot to a discord server]]
+[[Installing the plugin]]
+[[Configuring the plugin]]
+[[Using the v17.0 message sending features]]
