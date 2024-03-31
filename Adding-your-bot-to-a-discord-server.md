@@ -9,4 +9,5 @@ https://discord.com/api/oauth2/authorize?client_id=applicationid&permissions=307
 7. You will now get a screen in which you can select the server you want to add the bot to.
 8. Click authorize.
 
-Now you should see the discord bot in the server you added it to.
+You should see the discord bot in the server you added it to.  
+Now you have created a bot and added it to a discord server, next [install the plugin on your Minecraft server](https://github.com/mopsy14/Minecraft-Discord-Statusbot/wiki/Installing-the-plugin).
