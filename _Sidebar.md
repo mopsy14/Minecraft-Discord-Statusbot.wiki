@@ -1,7 +1,9 @@
 # Statusbot Wiki
 
 ### [[Getting started]] 
+
 <hr>
+
 ### [[Creating a discord bot]]
 ### [[Adding your bot to a discord server]]
 ### [[Installing the plugin]]
