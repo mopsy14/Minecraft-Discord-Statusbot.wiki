@@ -1,5 +1,5 @@
-First create a discord bot. [This](https://github.com/mopsy14/Spigot-Statusbot/wiki/Creating-a-discord-bot) is a guide that tells you how.
+The installation of the Statusbot can be divided into 3 parts:
 
-And [this](https://github.com/mopsy14/Spigot-Statusbot/wiki/Adding-your-bot-to-a-discord-server) guide tells you how you add the bot to a discord server.
-
-Go to the [Installing the plugin page](https://github.com/mopsy14/Minecraft-Discord-Statusbot/wiki/Installing-the-plugin).
+1. [Create a discord bot](https://github.com/mopsy14/Spigot-Statusbot/wiki/Creating-a-discord-bot).  
+2. [Add your newly created bot to your discord server](https://github.com/mopsy14/Spigot-Statusbot/wiki/Adding-your-bot-to-a-discord-server).  
+3. [Actually installing the plugin](https://github.com/mopsy14/Minecraft-Discord-Statusbot/wiki/Installing-the-plugin).  
