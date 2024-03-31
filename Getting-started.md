@@ -1,5 +1,6 @@
-The installation of the Statusbot can be divided into 3 parts:
+The installation of the Statusbot can be divided into 4 parts:
 
 1. [Create a discord bot](https://github.com/mopsy14/Spigot-Statusbot/wiki/Creating-a-discord-bot).  
 2. [Add your newly created bot to your discord server](https://github.com/mopsy14/Spigot-Statusbot/wiki/Adding-your-bot-to-a-discord-server).  
-3. [Actually installing the plugin](https://github.com/mopsy14/Minecraft-Discord-Statusbot/wiki/Installing-the-plugin).  
+3. [Actually installing the plugin](https://github.com/mopsy14/Minecraft-Discord-Statusbot/wiki/Installing-the-plugin).   
+4. [Configuring the plugin](https://github.com/mopsy14/Minecraft-Discord-Statusbot/wiki/Configuring-the-plugin).  
