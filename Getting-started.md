@@ -6,3 +6,5 @@ The installation of the Statusbot can be divided into 4 parts:
 4. [Configuring the plugin](https://github.com/mopsy14/Minecraft-Discord-Statusbot/wiki/Configuring-the-plugin).  
 
 If you are using v17.0+ you can also [let the bot send messages](https://github.com/mopsy14/Minecraft-Discord-Statusbot/wiki/Using-the-v17.0---message-sending-features).
+
+There is also a [video tutorial](https://www.youtube.com/watch?v=dB5ts239Ujc) available.
